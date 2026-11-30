@@ -95,7 +95,7 @@ class InicioScreen extends StatelessWidget {
             ),
 
             TarjetaCampana(
-              titulo: 'Ayuda a animales',
+              titulo: 'Ayuda a los animales',
               descripcion:
                   'Colabora con refugios y animales que necesitan alimento, atención y protección.',
               imagen: 'assets/images/campanias/Animales.png',
